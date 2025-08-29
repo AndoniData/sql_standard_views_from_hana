@@ -1,0 +1,6 @@
+SELECT MATNR AS "Material",
+    BWART AS "Movement Type",
+    COUNT(BWART) AS "Q movs"
+FROM MSEG
+GROUP BY MATNR, BWART
+ORDER BY MATNR
